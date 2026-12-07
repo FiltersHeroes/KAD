@@ -1,7 +1,7 @@
 ! Title: 🇵🇱 KAD - STOP Przekrętom
 ! Description: Filtry chroniące przed różnymi zagrożeniami w polskiej sieci, takimi jak wirusy, fałszywe sklepy i subskrypcje SMS. Dodatkowo zawierają one wpisy stworzone przez CERT Polska, legalniewsieci.pl, KNF i inne zespoły.
-! Last modified: Mon, 07 Dec 2026, 22:03 UTC+01:00
-! Version: 2026.12.7.1
+! Last modified: Mon, 07 Dec 2026, 23:14 UTC+01:00
+! Version: 2026.12.7.2
 ! Expires: 2 days
 ! License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 ! Creator: azet12
@@ -2990,7 +2990,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||abberufen.de^$all
 ||abbocunmed.store^$all
 ||abbonamentopremium.digital^$all
-||abbonebefr.store^$all
 ||abbrulbas.store^$all
 ||abc-net-au-news-2026.online^$all
 ||abc-net-au-news.online^$all
@@ -3024,6 +3023,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||achaejamah.store^$all
 ||acide-boswellique.com^$all
 ||acidpilot.com^$all
+||acik-nimetzade.digital^$all
+||acopiencia.shop^$all
 ||acornharboraisle.shop^$all
 ||acornharborcorner.shop^$all
 ||acornharbordepot.shop^$all
@@ -3074,6 +3075,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||adipexai.com^$all
 ||adipexai.pro^$all
 ||adler-forge.org^$all
+||adler-quant.com^$all
 ||adler-quantai.com^$all
 ||adlerquantai.online^$all
 ||adlerquantaiapp.com^$all
@@ -4655,7 +4657,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alebilet.pi-ofera983459.lol^$all
 ||alebilet.pi-ofera985466.shop^$all
 ||alebilet.pi-oferta059301.top^$all
-||alebilet.pi-oferta88421.lat^$all
 ||alebilet.pi-oferta98456.lol^$all
 ||alebilet.pi-oferta843543.shop^$all
 ||alebilet.pi-oferta858151.lat^$all
@@ -5337,7 +5338,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegro.36483478h34.xyz^$all
 ||allegro.37542634g3.lat^$all
 ||allegro.00045040492.surf^$all
-||allegro.00049499994.quest^$all
 ||allegro.68950159.shop^$all
 ||allegro.75472479.sbs^$all
 ||allegro.90392101pfo4iu28.pics^$all
@@ -5945,7 +5945,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegro.pi-ofera983459.lol^$all
 ||allegro.pi-ofera985466.shop^$all
 ||allegro.pi-oferta059301.top^$all
-||allegro.pi-oferta88421.lat^$all
 ||allegro.pi-oferta98456.lol^$all
 ||allegro.pi-oferta843543.shop^$all
 ||allegro.pi-oferta858151.lat^$all
@@ -6340,7 +6339,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegro.pl-xbox-series-x-oferta29844.cfd^$all
 ||allegro.pl-xbox-series-x-pad-1t.sbs^$all
 ||allegro.pl-xbox-series-x.cfd^$all
-||allegro.pl-zakupy23875.sbs^$all
 ||allegro.pl-zamow4219821.cfd^$all
 ||allegro.pl-zamowienie.shop^$all
 ||allegro.placisz.shop^$all
@@ -7635,7 +7633,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegrolokalnie.pi-ofera983459.lol^$all
 ||allegrolokalnie.pi-ofera985466.shop^$all
 ||allegrolokalnie.pi-oferta059301.top^$all
-||allegrolokalnie.pi-oferta88421.lat^$all
 ||allegrolokalnie.pi-oferta98456.lol^$all
 ||allegrolokalnie.pi-oferta843543.shop^$all
 ||allegrolokalnie.pi-oferta858151.lat^$all
@@ -8185,8 +8182,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegrolokalnie.pl-xbox-series-x-oferta29844.cfd^$all
 ||allegrolokalnie.pl-xbox-series-x-pad-1t.sbs^$all
 ||allegrolokalnie.pl-xbox-series-x.cfd^$all
-||allegrolokalnie.pl-zakupy23875.sbs^$all
-||allegrolokalnie.pl-zakupy993812231.top^$all
 ||allegrolokalnie.pl-zamow4219821.cfd^$all
 ||allegrolokalnie.pl-zamow-id984127481.cfd^$all
 ||allegrolokalnie.placisz.shop^$all
@@ -8499,6 +8494,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alpivestasoftware.com^$all
 ||altanegrayx.com^$all
 ||altapeculianza.shop^$all
+||altaprestorio.digital^$all
 ||altario-veyron.company^$all
 ||altarisprimefinans.digital^$all
 ||altattire.top^$all
@@ -8526,6 +8522,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alveriabrinex.net^$all
 ||alveriktannenfeld.net^$all
 ||alveriotrade92.shop^$all
+||alveriotrade.digital^$all
 ||alveriotradeapp.shop^$all
 ||alvexo-bot.com^$all
 ||alvobitluxe.shop^$all
@@ -8535,6 +8532,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alyqervan.top^$all
 ||alza-bitmarea-digital.pages.dev^$all
 ||alzabitmareasystem.com^$all
+||alzario-fintrixia.shop^$all
 ||amainosmane1794773323167.0230172.meusitehostgator.com.br^$all
 ||amanahcapitalai.digital^$all
 ||amanoz.site^$all
@@ -8573,6 +8571,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||amplia-lograveza.com^$all
 ||amplia-valiaduria.pro^$all
 ||amplialograveza.com^$all
+||amplio-creditian.digital^$all
 ||amplioacopiario.com^$all
 ||ampliocreditianar.pro^$all
 ||amplioprovechaje.com^$all
@@ -8591,6 +8590,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||amzn-s3-krlubvkjdfrsd.s3.ap-southeast-2.amazonaws.com^$all
 ||amzview.13-68-191-14.cpanel.site^$all
 ||anacondalacewood.shop^$all
+||anadolu-ai.org^$all
 ||ananos-capital.live^$all
 ||ananoscapital.net^$all
 ||anapnscuci.store^$all
@@ -8771,6 +8771,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||artemisgpt.digital^$all
 ||arthrovia.pro^$all
 ||artificial-intelligencesuite.click^$all
+||artificialintelligenceinvestment.shop^$all
 ||artmeshora.info^$all
 ||artpathary.top^$all
 ||arvelton.world^$all
@@ -8988,6 +8989,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||averatomatm.biz^$all
 ||averatomatm.pro^$all
 ||averianza.com^$all
+||averilaj-hr.live^$all
 ||averilaj.com^$all
 ||averimonte.com^$all
 ||averimonte.online^$all
@@ -8995,6 +8997,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||averoxtrader1ai.com^$all
 ||avexprofit.biz^$all
 ||avgp8t.corefutureforge.surf^$all
+||avida-kortet.com^$all
+||avinova.shop^$all
 ||avkastelse.com^$all
 ||avkastorden.com^$all
 ||avlonera.com^$all
@@ -9112,6 +9116,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||baltic-per7.web.app^$all
 ||baluartivo.space^$all
 ||bamirire.top^$all
+||bancomasterai.com^$all
 ||bankagarantiliyatirimlar.shop^$all
 ||bankakilku24p.one^$all
 ||bankasalidola.shop^$all
@@ -9181,6 +9186,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||bdbddb.sbs^$all
 ||bddbdb.sbs^$all
 ||bdddbw.sbs^$all
+||be-epargniture.net^$all
 ||be-technowdays.com^$all
 ||beaconfundamoren.com^$all
 ||beacongrove.digital^$all
@@ -9278,6 +9284,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||beurswinsttrek.digital^$all
 ||bexanduro.shop^$all
 ||bexlowprime.cyou^$all
+||bexolan.org^$all
 ||bexolan.pro^$all
 ||bexulvario.shop^$all
 ||bexuril-aqmeno.com^$all
@@ -9350,6 +9357,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||billingopenai.com^$all
 ||billowing-bonus-3eb7.lonnyshanny605ohs1.workers.dev^$all
 ||bilrexbitcoin72.org^$all
+||bimba-y-lola.com^$all
 ||bimebfelon.store^$all
 ||binance.passionodyssey.com^$all
 ||bingarusa.com^$all
@@ -9373,6 +9381,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||bireadofa.lovable.app^$all
 ||birikim-fonculuk.digital^$all
 ||birikimfonculuk.click^$all
+||birikimfonculuk.shop^$all
 ||birkevermostein.org^$all
 ||birracracc.store^$all
 ||birvix-fondtrix-tr.net^$all
@@ -9395,6 +9404,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||bitcoingoldmine-digital.pages.dev^$all
 ||bitcoinlexipro-platform.com^$all
 ||bitcoinplatform.digital^$all
+||bitcoinscarcitysystem.com^$all
 ||bitcointradeai.cfd^$all
 ||bitcointradeapp.shop^$all
 ||bitcointrader-ai-pro.digital^$all
@@ -9625,6 +9635,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||borsa-ai.pro^$all
 ||borsa-attivoria.pro^$all
 ||borsa-oyna-app.com^$all
+||borsaaiun.net^$all
 ||borsbrygge.pro^$all
 ||bosquerendencia.space^$all
 ||bosquetplacange.space^$all
@@ -9763,7 +9774,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||broadreturnifery.com^$all
 ||broccuntru.store^$all
 ||broken-violate-code-95676511a.pages.dev^$all
-||brolikent.com^$all
 ||broncinces.store^$all
 ||bronfinoryx-digital.pages.dev^$all
 ||bronxridge.top^$all
@@ -9961,6 +9971,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||caja-inversora-ia.top^$all
 ||cajocebi.top^$all
 ||calabvent-pro.pages.dev^$all
+||calabvent.shop^$all
 ||calaminizi.store^$all
 ||calarixtrader1-8.com^$all
 ||calcuinalv.store^$all
@@ -10042,7 +10053,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cardgift.fit^$all
 ||cardine-crescivanta.net^$all
 ||cardinecrescivanta.online^$all
-||careformommy.com^$all
 ||carmine-chopine.shop^$all
 ||carmine-duffel.shop^$all
 ||carmine-escarpin.shop^$all
@@ -10095,6 +10105,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cavendruqio.shop^$all
 ||cavilnarco.store^$all
 ||cavomexir.shop^$all
+||cavorqueno.net^$all
 ||cavorqueno.org^$all
 ||cavorqueno.sbs^$all
 ||cavzomelix.shop^$all
@@ -10161,9 +10172,11 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cerebepici.store^$all
 ||cerecete.com^$all
 ||cerfpatrimoire.store^$all
+||cerfrendoire.digital^$all
 ||ceritestop.store^$all
 ||cernegualc.store^$all
 ||cert.barefootwebdesign.com^$all
+||certaganhovento.pro^$all
 ||certalis.top^$all
 ||certificate-manager-wix-id2852979.atlantecaseario.com^$all
 ||certoinvestancia.digital^$all
@@ -10189,6 +10202,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cewuvoka.top^$all
 ||ceyloninvest-lk.live^$all
 ||ceyloninvest.tech^$all
+||ceylonpetroleuminvest.shop^$all
 ||cezcoiner.digital^$all
 ||cezfinpro.pro^$all
 ||ceztvone-ai.com^$all
@@ -10339,11 +10353,13 @@ sklep-agrohurt.eu##^responseheader(location)
 ||clairepartavoir.com^$all
 ||clairepartavoir.sbs^$all
 ||clairfondivo.space^$all
+||clairinvion-app.pro^$all
 ||clairjaugesane.com^$all
 ||clairtermelance.online^$all
 ||clairtermlance.digital^$all
 ||clara-contalia.live^$all
 ||clara-fundencia.com.br^$all
+||clara-valimeza.live^$all
 ||claracanjebanza-ar.com^$all
 ||claracanjebanza.com^$all
 ||claramedralorio-es.pro^$all
@@ -10454,6 +10470,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||coesidispe.store^$all
 ||cofanolucriaria.pro^$all
 ||coffeeibl.top^$all
+||coffrncia.shop^$all
 ||cofmintmarkets.store^$all
 ||cofreroganancoz-ia.es^$all
 ||cogift.buzz^$all
@@ -10502,6 +10519,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||com-oferta8129391391.sbs^$all
 ||com-oferta81312939123.sbs^$all
 ||comfopentt.store^$all
+||commandplacance.digital^$all
 ||commiraspo.store^$all
 ||commublast.store^$all
 ||commudigui.store^$all
@@ -10578,7 +10596,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||contentcompliancegroup.onrender.com^$all
 ||conteonoma.store^$all
 ||contezapo.store^$all
-||continentalselect.shop^$all
 ||contispaur.store^$all
 ||contivanca.com^$all
 ||contpaqi-spain.top^$all
@@ -10669,6 +10686,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||countmetil.store^$all
 ||couponeau.solutions^$all
 ||couponeausystem.com^$all
+||courbetai.cfd^$all
 ||courcef.com^$all
 ||coursewelequity.store^$all
 ||courtegure-ai.com^$all
@@ -10709,7 +10727,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||crailblatkri.top^$all
 ||craivkrouts.digital^$all
 ||crammasie-glaik.shop^$all
-||cranfordlodge.com^$all
 ||craveflirt.com^$all
 ||crawlburns.store^$all
 ||crawler78.github.io^$all
@@ -10732,6 +10749,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||crescer-calyron.site^$all
 ||crescislink.digital^$all
 ||crescivolta-it.net^$all
+||crescivolta-official.online^$all
 ||cresciwolte.shop^$all
 ||crescobase.com^$all
 ||cressandalder.com^$all
@@ -10810,6 +10828,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cryptonexwize.space^$all
 ||cryptonixai.click^$all
 ||cryptonixai.org^$all
+||cryptonixai.sbs^$all
 ||cryptorentivo.store^$all
 ||cryptorobochain.space^$all
 ||cryptosbullet.com^$all
@@ -10850,6 +10869,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||cumbrefinrevo-official.com^$all
 ||cumbremaduranza.com^$all
 ||cumbreprendumbre.com^$all
+||cumbreprendumbrecl.com^$all
 ||cumbreprovechuria.com^$all
 ||cumbrevalimorena.com^$all
 ||cumbroinvestar.pro^$all
@@ -10991,7 +11011,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||datanestod.info^$all
 ||datapredirectionguestcheck.com^$all
 ||datarockvalnex-engine.com^$all
-||datescheckinouts-258104.com^$all
 ||datescheckinouts-741926.com^$all
 ||datwar.space^$all
 ||davantance.com^$all
@@ -11460,7 +11479,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||dijkai.com^$all
 ||dilagreere.store^$all
 ||dilegcarpi.store^$all
-||dilocs.shop^$all
 ||dilolscimm.store^$all
 ||dimuhikoly.lovable.app^$all
 ||dinamanest.casa^$all
@@ -12068,6 +12086,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||dobels.barisodneccad.click^$all
 ||dobitura-ht.online^$all
 ||dobitura-pt.online^$all
+||dobitura.site^$all
 ||dobraaktywolnia.net^$all
 ||docs.ipos.mu^$all
 ||docsend.file.document.slmondrury.com^$all
@@ -12107,6 +12126,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||donlineoutletshu.shop^$all
 ||donniespin.store^$all
 ||donosarina.com^$all
+||donosarina.org^$all
 ||donzedisum.store^$all
 ||dopehot.store^$all
 ||doradofondanza.store^$all
@@ -12126,6 +12146,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||dorobkizna.com^$all
 ||dorquenal.pro^$all
 ||dortalonix-tech.com^$all
+||dorukfundex-solution.com^$all
 ||dorvanekaibot.com^$all
 ||doryphore.wildernes.info^$all
 ||dorzavemulio.shop^$all
@@ -12294,7 +12315,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||dutch-corevect.nl^$all
 ||duvdevan-ai.org^$all
 ||dv7ajn.sbs^$all
-||dv905sj2pm963.gaullacfashion.shop^$all
 ||dvilku.bond^$all
 ||dvilku.cfd^$all
 ||dvilku.cyou^$all
@@ -12327,6 +12347,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||dynamic-trevionsoftware.pro^$all
 ||dynamicedge-ai-pro.com^$all
 ||dynamicfinance-ai.com^$all
+||dynamictrevionpro.com^$all
 ||dynamictreviontech.com^$all
 ||dynathexis.shop^$all
 ||dyotasystems.com^$all
@@ -12411,6 +12432,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||echopost.shop^$all
 ||echozpixel.top^$all
 ||ecilfbll.shop^$all
+||eclaissance-platform.pro^$all
 ||eco-friendly-decor.shop^$all
 ||ecomeshika.pro^$all
 ||econarixeconarixsystem.com^$all
@@ -12489,6 +12511,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||elettaggra.store^$all
 ||elevefinoble.pro^$all
 ||elevevextera.club^$all
+||elevevextera.digital^$all
 ||elgrace25.com^$all
 ||elgwhy.shop^$all
 ||elidoro.org^$all
@@ -12499,6 +12522,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||elitemarket-ai.com^$all
 ||eliteq.org^$all
 ||eliteseotest.com^$all
+||elitetrinex.pro^$all
 ||elitexcorevia-pro.com^$all
 ||elixiragent.net^$all
 ||ellectrical.com^$all
@@ -12606,6 +12630,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||epargniture-be.pro^$all
 ||epargniture.app^$all
 ||epargniture.com^$all
+||epargniture.info^$all
 ||eparveline.com^$all
 ||epicmanerix-xp.digital^$all
 ||epicmaxalthub.biz^$all
@@ -12702,6 +12727,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||essudcorno.store^$all
 ||estafated.eu.cc^$all
 ||estategridary.top^$all
+||estaveltradewise.digital^$all
 ||estervionisgpt.com^$all
 ||estfvre.bond^$all
 ||estovabien.es^$all
@@ -12795,6 +12821,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||evo-bridge-solution.com^$all
 ||evo-plata.net^$all
 ||evobitnex-rise.click^$all
+||evobridgenl.pro^$all
 ||evoke-edgesystem.com^$all
 ||evoluganod.store^$all
 ||evolurafa.store^$all
@@ -12890,6 +12917,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||falcongainode.store^$all
 ||falconprivateai.com^$all
 ||falconstakics.store^$all
+||falconvaultwicktech.shop^$all
 ||falconvestara.store^$all
 ||falconwertane-aibot.com^$all
 ||falconwertgrove.store^$all
@@ -13106,6 +13134,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||fiducenza-it.com^$all
 ||fiducenza-it.net^$all
 ||fiducenza-it.org^$all
+||fiducia-vaultix.shop^$all
 ||fiduciacore.digital^$all
 ||fieicd.tirinavoxolano.com^$all
 ||fieroquotarenza.com^$all
@@ -13165,6 +13194,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||finproject-ai.com^$all
 ||finprojectai.online^$all
 ||fintally.org^$all
+||finteltrixa.cfd^$all
 ||finterra-tech.pro^$all
 ||finterrabe.pro^$all
 ||fintest22template.best^$all
@@ -13181,6 +13211,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||fioktwuplupe.top^$all
 ||fiore-colvento-italy.sbs^$all
 ||fiorefonta.casa^$all
+||fiorino.digital^$all
 ||fioronexo.pro^$all
 ||fipihiw.top^$all
 ||fiquoterie-ch.com^$all
@@ -13288,6 +13319,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||fluirmercadopl.click^$all
 ||fluorsuper.store^$all
 ||fluorvanag.store^$all
+||flusso-valutezza.shop^$all
 ||flussomontalux-software.com^$all
 ||flussovaltexis.click^$all
 ||fluxenreserve.store^$all
@@ -13313,6 +13345,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||foldparis.com^$all
 ||foliho.digital^$all
 ||fonarik24pl.shop^$all
+||fondalrenten.pro^$all
 ||fondo-pensione.shop^$all
 ||fondoespanacrece.digital^$all
 ||fondrix-belko-official.sbs^$all
@@ -13392,12 +13425,14 @@ sklep-agrohurt.eu##^responseheader(location)
 ||forten.icu^$all
 ||forterendovale-ar.live^$all
 ||forterendovale-italy.com^$all
+||forterendovale.pro^$all
 ||forterendovale.shop^$all
 ||forterendovale.tech^$all
 ||forti-rendovanz.top^$all
 ||fortiethol.store^$all
 ||fortiumsummit.digital^$all
 ||fortrbinde.store^$all
+||forttresorique.digital^$all
 ||forttresorique.pro^$all
 ||forttrsorique.shop^$all
 ||fortuinheim-oplichtingsoft.shop^$all
@@ -13410,6 +13445,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||fortunode.store^$all
 ||fortynine-ai.com^$all
 ||forvesdaai.digital^$all
+||fossentraplatform.shop^$all
 ||fotaja.com^$all
 ||fotang.top^$all
 ||fotrind-findomd.best^$all
@@ -13510,7 +13546,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||frulqevanio.shop^$all
 ||fruttilenza.com^$all
 ||fry.aidev-future.buzz^$all
-||fs445bhx3b537.gaullacfashion.shop^$all
 ||fsdhda.eu.cc^$all
 ||fsdloverfy-24.com^$all
 ||fssjh.com^$all
@@ -13578,6 +13613,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||futuredriventech.buzz^$all
 ||futureproofdev.buzz^$all
 ||futuresgridco.com^$all
+||futurioaiinvestmentplatform.pro^$all
 ||futuristiccapitex.store^$all
 ||futuristicfondex.store^$all
 ||futuristicfundex.store^$all
@@ -13701,8 +13737,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gattafab.shop^$all
 ||gattaunpan.store^$all
 ||gaugewellanalytics.store^$all
-||gaullacfashion.shop^$all
 ||gauventis.digital^$all
+||gavironodeum.click^$all
 ||gavrelvanto.live^$all
 ||gavrithfundmere.uk^$all
 ||gavulenor.info^$all
@@ -13771,7 +13807,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gib-0i1i-businessing.pl-cyfrowerozwiazania.com^$all
 ||gib-4p5s-ingbusiness.pl-rozwiazaniacyfrowe.com^$all
 ||gib-9k9g-businessing.pl-cyfrowerozwiazania.com^$all
-||gift.harmoniously.vu^$all
 ||giftdash.rest^$all
 ||gigaoptionatom.top^$all
 ||gillettepolska.pl^$all
@@ -13885,6 +13920,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||goldspire-nexor-soft.com^$all
 ||goldspirenexor-bot.com^$all
 ||golfkireste.store^$all
+||golvurikenzai.pro^$all
 ||golygol.net^$all
 ||gomitprolu.casa^$all
 ||gongjag.shop^$all
@@ -13931,13 +13967,16 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gp7ov9.czachowska.pl^$all
 ||gpqk.pl^$all
 ||gpsdozor.click^$all
+||gpt3vappes.click^$all
 ||gpt-3vadipex-platform.shop^$all
 ||gpt-adipex9000.com^$all
 ||gpt-permaxsoftware.com^$all
+||gpt-v7-investion.live^$all
 ||gptai-gb.com^$all
 ||gptcoinorapulses-tech.com^$all
 ||gpteurax20ai.com^$all
 ||gptora-fi.com^$all
+||gptx2ifexpro.com^$all
 ||gr8wkt.nosouramman.com^$all
 ||grabfull.store^$all
 ||grabodicap.casa^$all
@@ -13971,6 +14010,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||greenlisse.com^$all
 ||greenmeshari.top^$all
 ||greenoverheaddoors.com^$all
+||greenwall-monvex-pro.com^$all
 ||greenwoodfinlore-au.com^$all
 ||grelvazumio.shop^$all
 ||grelzavonix.shop^$all
@@ -14028,6 +14068,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gswtzkr.eu.cc^$all
 ||gtohk.eu.cc^$all
 ||gtt1fy2y.cyou^$all
+||guadagnentis.digital^$all
 ||guadinexispro.pro^$all
 ||guadoroai.sbs^$all
 ||guaravoz.pro^$all
@@ -14070,8 +14111,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||h3hlz.mangaarbitrage.pics^$all
 ||h4y8t2.lat^$all
 ||h6w4n9p.pics^$all
-||h7q.vercel.app^$all
 ||h8q.vercel.app^$all
+||h9f228.kuripazutuxefexo.info^$all
+||h9f228.zaramonifama.info^$all
 ||h30ugt.viferolekefo.info^$all
 ||h78bf.growfuturedev.surf^$all
 ||haberanzura.com^$all
@@ -14093,6 +14135,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||halconinvernio.store^$all
 ||halfglow.site^$all
 ||halk-finance.sbs^$all
+||halkbankfinansal.click^$all
 ||hallo.jiaoyang677.sbs^$all
 ||haloflywheel-click.pages.dev^$all
 ||halstona.com^$all
@@ -14138,6 +14181,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||hateedite.store^$all
 ||hathercirnyqo.pro^$all
 ||hatune.digital^$all
+||hauterendemis.digital^$all
+||hautiercalyron-platform.com^$all
 ||hautprofitoire.digital^$all
 ||havaianaspolska.shop^$all
 ||havanganhosinteligentes.click^$all
@@ -14149,6 +14194,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||havenlink.sbs^$all
 ||haverzundro.shop^$all
 ||havgrtnora.shop^$all
+||havnvikcapvia.digital^$all
 ||havotoka.top^$all
 ||havreplacon.store^$all
 ||hawukyirii.pro^$all
@@ -14196,6 +14242,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||helqavero.shop^$all
 ||helrantaholm.digital^$all
 ||heltruvizan-uk.com^$all
+||heltruvizan.digital^$all
 ||henyhouhao.store^$all
 ||heofme.cannavita.pl^$all
 ||hep-platforma.com^$all
@@ -14420,6 +14467,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||iamtlrnocom.com^$all
 ||iandlw.sbs^$all
 ||iateclavi.casa^$all
+||iau7fa.kuripazutuxefexo.info^$all
+||iau7fa.zaramonifama.info^$all
 ||ibexai.net^$all
 ||ibraciott.casa^$all
 ||ibtiuj.danaamanahgroup.com^$all
@@ -14822,7 +14871,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||intal-trade.pro^$all
 ||intaltrade.net^$all
 ||intedeuphe.casa^$all
-||integratalent.pl^$all
 ||integrityoutpost.shop^$all
 ||integrivault.digital^$all
 ||intelbike.live^$all
@@ -15047,6 +15095,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||jasndcxsx.eu.cc^$all
 ||jasndcxvx.eu.cc^$all
 ||jasnorizna.com^$all
+||jasnybitnex.shop^$all
 ||jasnybrzeg.pro^$all
 ||jasnymajetarnik.com^$all
 ||jasonfxacademy.net^$all
@@ -15395,6 +15444,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||keropilander.xyz^$all
 ||kervaldario-it.net^$all
 ||kervaldario.sbs^$all
+||kervaldariode.net^$all
 ||kervomali.shop^$all
 ||kessendijkai.net^$all
 ||kesthoardfinance.space^$all
@@ -15483,8 +15533,11 @@ sklep-agrohurt.eu##^responseheader(location)
 ||kladinuspornik.com^$all
 ||klainhand.digital^$all
 ||klar-inveriks.shop^$all
+||klaraktivstad.digital^$all
+||klarcorevia.club^$all
 ||klarofonds.com^$all
 ||klarvermento.click^$all
+||klarvermogen.click^$all
 ||klarvermowald.digital^$all
 ||klarvoinsights.store^$all
 ||klavipregio.com^$all
@@ -15512,6 +15565,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||knithaus.shop^$all
 ||kobagep.com^$all
 ||kocholdingplatformu.click^$all
+||kocholdingprojesi.click^$all
 ||kodakunsoo.store^$all
 ||kofinance.pro^$all
 ||koftgvecch.store^$all
@@ -15669,6 +15723,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||kursvermberg.digital^$all
 ||kusobupu.top^$all
 ||kusoczeksala24p.shop^$all
+||kuu-arvostustech.com^$all
 ||kuuarvostus.click^$all
 ||kuvrothelx-app-pro.pages.dev^$all
 ||kuwp91291-2-129.click^$all
@@ -15704,6 +15759,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||laboutiqueok.com^$all
 ||lacosee-fr.shop^$all
 ||lacrecencia.com^$all
+||lacrecencia.org^$all
 ||lactiadvis.casa^$all
 ||lading-rendewoud-be.net^$all
 ||lading-rendewoud-be.online^$all
@@ -15719,6 +15775,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||lalpati.com^$all
 ||lamaniashop.com^$all
 ||lambofluxtrx.online^$all
+||lambofluxtrx.org^$all
 ||lamboledgeratom-spain.top^$all
 ||lambyield-ai.digital^$all
 ||lamerextra.store^$all
@@ -15763,6 +15820,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||larepublicainsightol.com^$all
 ||larepujournal24.pro^$all
 ||largefondriveplateforme.click^$all
+||largorisparenza.pro^$all
 ||larice-rendorio.net^$all
 ||larkin-trustmere.com^$all
 ||larpia.pl^$all
@@ -15801,6 +15859,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||laxizentovexotavo.click^$all
 ||lazmenavia.live^$all
 ||lazofevafifozikupamu.life^$all
+||lazofincore.click^$all
 ||lazqendro.shop^$all
 ||lazqorvexi.shop^$all
 ||lazymoney-ai.org^$all
@@ -15867,6 +15926,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||lemondepresshubix.info^$all
 ||lemondereportingqa.info^$all
 ||lemondeworlddailyra.com^$all
+||lempafondivones.digital^$all
 ||lendarance.live^$all
 ||lendarance.pro^$all
 ||lentomiraviro.digital^$all
@@ -15879,7 +15939,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||lepetittrou.shop^$all
 ||lepizixenefonaponuvo.life^$all
 ||lesbonsplansfr.com^$all
-||lesnica.harmoniously.vu^$all
 ||lesoiranlunn.info^$all
 ||lesoirmagy.pro^$all
 ||lesoirnuwzay.info^$all
@@ -15906,6 +15965,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||levryntrading.store^$all
 ||lewunav.top^$all
 ||lexfund-tr.sbs^$all
+||lexfund.cfd^$all
 ||lexumou.com^$all
 ||leyruoenf.weebly.com^$all
 ||leyvaasset.click^$all
@@ -16133,6 +16193,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||logenix.sbs^$all
 ||logical-azure-prshdbmj.edgeone.dev^$all
 ||logicedexark.xyz^$all
+||logicedgexa-ai.com^$all
 ||logiclevora2uplatform.com^$all
 ||logicmanerix-x.click^$all
 ||login-in.my^$all
@@ -16145,6 +16206,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||logotyresa.lovable.app^$all
 ||logowanieipko.michaelumzugsservice.com^$all
 ||lograntazgo.com^$all
+||lograsoria.online^$all
 ||logro-mandatorio.pro^$all
 ||logromandatorio.click^$all
 ||lohtragenz.com^$all
@@ -16174,6 +16236,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||lolvargenix-ai.top^$all
 ||lolvargenix.net^$all
 ||lomia.pl^$all
+||lomixuaiopiniones.shop^$all
 ||longtsotto.store^$all
 ||lonhju.cyou^$all
 ||lonhy.cyou^$all
@@ -16205,6 +16268,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||loscholloses.com^$all
 ||lossslowh.store^$all
 ||lotemaxlab.digital^$all
+||lotus-holdasca.live^$all
 ||lougchannpsale.com^$all
 ||lougchannpstyle.com^$all
 ||lougchemnp.com^$all
@@ -16319,6 +16383,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||luzendavrix.shop^$all
 ||luzmedreza.com^$all
 ||luzonfundvex-ai.com^$all
+||luzora-investengine.shop^$all
 ||lv584n6clfc18.buyvorax.shop^$all
 ||lv584n6clfc18.timagade.shop^$all
 ||lvidjdt.qpon^$all
@@ -16391,9 +16456,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||mailer343.adromider.top^$all
 ||mailinglife.net^$all
 ||mailsemailveirifucationofrsettings-dpgk7yxwdg6m.edgeone.dev^$all
-||maintenances.digital^$all
 ||majakauriorum.biz^$all
 ||majestefinara-ai.online^$all
+||majestefinara-engine.com^$all
 ||majetdvor.shop^$all
 ||majetendrarecenze.digital^$all
 ||majetisk.store^$all
@@ -16427,6 +16492,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||manchrasca.store^$all
 ||mandegarholding.com^$all
 ||mandiricapital.digital^$all
+||mandyfit.digital^$all
 ||mangonline.shop^$all
 ||mangosale.online^$all
 ||manoircapitif.store^$all
@@ -16453,6 +16519,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||marcin.cfd^$all
 ||marcoripre.store^$all
 ||mareafondivo.store^$all
+||mareafortencia.click^$all
 ||marecapitanca.store^$all
 ||maree-capitange-be.com^$all
 ||maree-capitange.net^$all
@@ -16562,6 +16629,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||mendravulio.shop^$all
 ||menjarast.com^$all
 ||menjovrednik.com^$all
+||menjovrednik.org^$all
 ||menovire.live^$all
 ||mensajesdelosangeles.com^$all
 ||mente-autonoma-it.online^$all
@@ -16576,6 +16644,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||mercerholm.digital^$all
 ||merciagaincroft-ai.com^$all
 ||mercivanta.site^$all
+||merconderendaviepro.click^$all
 ||merestrandassets.com^$all
 ||meridalis.shop^$all
 ||meridianfundale-ai.com^$all
@@ -16718,6 +16787,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||mirgra.info-dis2fkt9920.cfd^$all
 ||mirgra.zfakinfo23.pl^$all
 ||mirlovalorio.store^$all
+||mirovinskiracun.digital^$all
 ||mirrubinotrx.sbs^$all
 ||mirtocapitorio.store^$all
 ||mirtofondavale.digital^$all
@@ -16804,9 +16874,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||monarcarentivo.store^$all
 ||monarchyieldera.space^$all
 ||monarobondleighai.com^$all
-||mondaconce.store^$all
 ||monet-pevnov-cz.org^$all
 ||monet-pevnov.org^$all
+||monetalgeran.pro^$all
 ||monetincar.store^$all
 ||monetraxis-system.com^$all
 ||monetriz.pro^$all
@@ -17050,6 +17120,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||nantivance.com^$all
 ||nantivance.online^$all
 ||napatuf.top^$all
+||napfenycaprivo.digital^$all
 ||napinuca.top^$all
 ||naprasix.lovable.app^$all
 ||narastnica.com^$all
@@ -17141,6 +17212,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||netnewbalances.com^$all
 ||nettarepatrimione.store^$all
 ||nettikasinosocial.com^$all
+||nettocapitriva.digital^$all
 ||nettvern-platform.com^$all
 ||neupragenz.com^$all
 ||neurotradeai-shop.pages.dev^$all
@@ -17171,6 +17243,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||newsy9-saepe36.cfd^$all
 ||newtone-ai.com^$all
 ||newtsonclouds.digital^$all
+||nexaaitrading.net^$all
 ||nexaconsult.info^$all
 ||nexalvo-ia-57.online^$all
 ||nexalvoria.site^$all
@@ -17190,7 +17263,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||nexmatic-flow-system.com^$all
 ||nexo-progreso.org^$all
 ||nexo.com1974121.top^$all
+||nexoacervolia.shop^$all
 ||nexokarodavolivopira.digital^$all
+||nexoplazexfunds.digital^$all
 ||nexora-calvarix.online^$all
 ||nexoracapital-ai.net^$all
 ||nexoratrade-dk.com^$all
@@ -17267,6 +17342,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||ninedsf.click^$all
 ||ninnopalmo.store^$all
 ||nioeposer.lovable.app^$all
+||nipponinvest-system.com^$all
 ||nirevantaai.net^$all
 ||nirvaextra.store^$all
 ||nirvoramullaton.space^$all
@@ -17434,6 +17510,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||novaequium.store^$all
 ||novaertragmere.space^$all
 ||novafuturetechdev.buzz^$all
+||novaire-luxent.shop^$all
 ||novaledgerfr.pro^$all
 ||novalith.digital^$all
 ||novaluxeronapp.com^$all
@@ -17448,7 +17525,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||noveeparvance.com^$all
 ||noveeparvance.net^$all
 ||novellio.top^$all
-||novexdelivery.com^$all
 ||novinapuls.pro^$all
 ||novionispatrimonix.com^$all
 ||novirinomorivaroviro.com^$all
@@ -17474,6 +17550,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||noyadsquea.store^$all
 ||noyau-modevo.digital^$all
 ||noyaumodevo.club^$all
+||noyaumodevo.com^$all
 ||noyaumodevoia.shop^$all
 ||npfv.net^$all
 ||npfv.pro^$all
@@ -18503,7 +18580,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||olx.pi-ofera983459.lol^$all
 ||olx.pi-ofera985466.shop^$all
 ||olx.pi-oferta059301.top^$all
-||olx.pi-oferta88421.lat^$all
 ||olx.pi-oferta98456.lol^$all
 ||olx.pi-oferta843543.shop^$all
 ||olx.pi-oferta858151.lat^$all
@@ -18916,7 +18992,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||olx.pl-xbox-series-x-oferta29844.cfd^$all
 ||olx.pl-xbox-series-x-pad-1t.sbs^$all
 ||olx.pl-xbox-series-x.cfd^$all
-||olx.pl-zakupy23875.sbs^$all
 ||olx.pl-zamow4219821.cfd^$all
 ||olx.pl-zamowienie.shop^$all
 ||olx.placisz.shop^$all
@@ -19221,6 +19296,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||opulentfig.vip^$all
 ||opvzasudor.store^$all
 ||oqlxzq.lumisignum.pl^$all
+||oracletrix.pro^$all
 ||oraclhashtrx-au.com^$all
 ||orage-invionsoftware.com^$all
 ||oralarga.com^$all
@@ -19259,6 +19335,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||orlindax.com^$all
 ||orlindstore.shop^$all
 ||ornavkastlund-dk.live^$all
+||ornavkastlund.online^$all
 ||ornestp.bond^$all
 ||ornestp.cyou^$all
 ||ornesty.cyou^$all
@@ -19314,6 +19391,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||osiu1290-200.casa^$all
 ||osmiraventurance.com^$all
 ||osmosectoventurio.com^$all
+||osmosis-ventures.cfd^$all
 ||osmosis-ventures.org^$all
 ||osmosisventures-cl.site^$all
 ||osmosisventures.biz^$all
@@ -19384,7 +19462,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||oylumex.live^$all
 ||ozarixtrade5pro.com^$all
 ||ozxrtva.lat^$all
-||ozzpiw.harmoniously.vu^$all
 ||p1rkcd.icu^$all
 ||p2beom-x8ki-letl-twmt.n7.xano.io^$all
 ||p4v8c2z.pics^$all
@@ -19503,6 +19580,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pasmoczynski.faktury829030x-wtdsnyplus28.pl^$all
 ||passarhodo.store^$all
 ||passequies.store^$all
+||passivnogodokhoda.click^$all
 ||passivnyydokhod.shop^$all
 ||passueiett.store^$all
 ||pathbyriver.com^$all
@@ -19653,6 +19731,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pfeiltauschmehrat.com^$all
 ||pfennigau-signale.net^$all
 ||pfennigau-sparrain.live^$all
+||pfmgf8.kuripazutuxefexo.info^$all
 ||pge-ebok.ellectrical.com^$all
 ||pge.northivelle.sk^$all
 ||pge.szklarnianadjeziorem.pl^$all
@@ -19683,6 +19762,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||phuongkimhung.store^$all
 ||phuwerteinwersowia.com^$all
 ||phyapodom.store^$all
+||phynoynversorya.pro^$all
 ||physianis.store^$all
 ||physicisto.casa^$all
 ||pi3820cv2c1.shop^$all
@@ -19720,7 +19800,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pi-ofera983459.lol^$all
 ||pi-ofera985466.shop^$all
 ||pi-oferta059301.top^$all
-||pi-oferta88421.lat^$all
 ||pi-oferta98456.lol^$all
 ||pi-oferta843543.shop^$all
 ||pi-oferta858151.lat^$all
@@ -19747,6 +19826,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pi-przedmioty24.top^$all
 ||pi-przedmioty.cfd^$all
 ||pi-przednnioty.sbs^$all
+||pianificazionefinanziaria.click^$all
 ||piccoinvestione.store^$all
 ||piccoquotaldenza.com^$all
 ||piccoquotaldenza.live^$all
@@ -19757,6 +19837,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pico-lucrenca-br.net^$all
 ||piedrarendivo.space^$all
 ||pieninyzew.pro^$all
+||pienovalutenza.digital^$all
 ||piercingxxlofficial.shop^$all
 ||piercingxxlstyle.shop^$all
 ||pierrevalorette.store^$all
@@ -20226,7 +20307,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pl-xbox-series-x-oferta29844.cfd^$all
 ||pl-xbox-series-x-pad-1t.sbs^$all
 ||pl-xbox-series-x.cfd^$all
-||pl-zakupy23875.sbs^$all
 ||pl-zamow4219821.cfd^$all
 ||pl-zamowienie.shop^$all
 ||pl.0003201.site^$all
@@ -20366,6 +20446,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pn-odbior629174.cyou^$all
 ||pn-paczuha92740xs.cyou^$all
 ||pnaf-ia.com^$all
+||pnaf-plataforma.site^$all
 ||pnaf-pt.biz^$all
 ||pnaf-pt.net^$all
 ||pnaf-pt.online^$all
@@ -20504,6 +20585,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||porirolefire.net^$all
 ||porironoloru.net^$all
 ||portalgazette.cyou^$all
+||portbitsolution.com^$all
 ||portesca-ai.com^$all
 ||portesca-ai.net^$all
 ||portexi-lunaropro.com^$all
@@ -20564,7 +20646,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||prcieuxlumerion.digital^$all
 ||prcisactifcittech.com^$all
 ||preapinfan.store^$all
-||prearrivalstayguest-confirmstaydata.com^$all
 ||prececensu.store^$all
 ||precerigag.store^$all
 ||preciazoes.com^$all
@@ -20612,6 +20693,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||preznamnozownia.net^$all
 ||preznamnozownia.pro^$all
 ||prezzo-attivezz.digital^$all
+||prezzoattivezz.club^$all
 ||priascaerz.com^$all
 ||pricedealau.com^$all
 ||prigipones.store^$all
@@ -20952,12 +21034,14 @@ sklep-agrohurt.eu##^responseheader(location)
 ||quantaresco.sbs^$all
 ||quantarillaz-es.net^$all
 ||quantarillaz.net^$all
+||quantarillazes.site^$all
 ||quantarucho.com^$all
 ||quante-solerav.com^$all
 ||quanteliniv.pro^$all
 ||quantelona-ai.com^$all
 ||quantelona.com^$all
 ||quantelona.sbs^$all
+||quanteluzzo.net^$all
 ||quanteluzzo.sbs^$all
 ||quantemarismax.com^$all
 ||quantenki.net^$all
@@ -20965,12 +21049,14 @@ sklep-agrohurt.eu##^responseheader(location)
 ||quantesolerav.org^$all
 ||quantexbelgica.pro^$all
 ||quantexbelgicaplatform.com^$all
+||quantexdanmark.pro^$all
 ||quantexfinrevo.pro^$all
 ||quantexfrance.online^$all
 ||quantexfrance.site^$all
 ||quantexitalica.xyz^$all
 ||quantexitalicasoft.com^$all
 ||quantexmagyar.live^$all
+||quantexnederland.digital^$all
 ||quantezastro.com^$all
 ||quanteziccio.com^$all
 ||quantezinhox.net^$all
@@ -21080,6 +21166,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||qytan.shop^$all
 ||qythos.shop^$all
 ||qyxafiu.pro^$all
+||qzovarel-de.site^$all
 ||r2ww4s.pics^$all
 ||r2yge4.mspw.pl^$all
 ||r3ew4r.cyou^$all
@@ -21134,7 +21221,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||rakibo.top^$all
 ||rakutorakyapitaru.net^$all
 ||raldevorn-ai.it^$all
+||raldevorn-es.sbs^$all
 ||ralimo.shop^$all
+||ralinio.click^$all
 ||ralisio.shop^$all
 ||ralquenor.net^$all
 ||ralquenor.org^$all
@@ -21151,6 +21240,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||raportherald.shop^$all
 ||rapportance-ai.sbs^$all
 ||raserlurch.store^$all
+||rask-tellenaden.online^$all
 ||rasktellenaden.net^$all
 ||rasktellenaden.org^$all
 ||raspy-breeze-c50d.willflossie51583m4.workers.dev^$all
@@ -21186,13 +21276,13 @@ sklep-agrohurt.eu##^responseheader(location)
 ||ravzuko-kelmavo-dorkani.pages.dev^$all
 ||ravzunelqio.shop^$all
 ||rayo-capital.top^$all
+||rayoluxorix.click^$all
 ||raypathcare.shop^$all
 ||razerpolska.com^$all
 ||razziprovo.store^$all
 ||rcuastz.eu.cc^$all
 ||rdghjhktgn-dprbztzfr2ic.edgeone.dev^$all
 ||rdituanza.com^$all
-||rdrt.0816getraenke-alternatif.de^$all
 ||rdynw.com^$all
 ||rdzen-luxevo-engine.com^$all
 ||reacczeppa.store^$all
@@ -21251,6 +21341,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||regentvaultis.space^$all
 ||regereifungswerk.net^$all
 ||regereifungswerk.pro^$all
+||regiacaudencia.digital^$all
 ||regiapatrimonza.shop^$all
 ||regiofondencia.store^$all
 ||regiofondione.store^$all
@@ -21298,6 +21389,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||rendaubine.com^$all
 ||rendavalia.com^$all
 ||rendavoire-be.net^$all
+||rendavoire.click^$all
 ||rendelomuur.com^$all
 ||rendelomuur.org^$all
 ||rendelschap.com^$all
@@ -21396,6 +21488,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||rentelucavieplatform.click^$all
 ||renterichance.digital^$all
 ||rentesine.com^$all
+||rentiance.digital^$all
 ||rentningsel.com^$all
 ||rentoviraai.com^$all
 ||rentpathika.pro^$all
@@ -21426,6 +21519,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||reservonce-ai.org^$all
 ||reservonce.com^$all
 ||reservonce.net^$all
+||reservonce.org^$all
 ||resetdesac.store^$all
 ||resgaturaedicao.shop^$all
 ||resmihukumet.pro^$all
@@ -21617,6 +21711,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||ritualsstoreeu.shop^$all
 ||ritualsvip-euonline.shop^$all
 ||riuscstric.store^$all
+||rivadrivenza.pro^$all
 ||rivagepatrimif.store^$all
 ||rivalconfl.store^$all
 ||rivapatrimenza.store^$all
@@ -21794,6 +21889,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||ruscetrans.casa^$all
 ||rusliyi.space^$all
 ||rust-vzlet.pro^$all
+||rusten-krestin.online^$all
 ||rustenkrestin-shop.pages.dev^$all
 ||rustic-dawn.com^$all
 ||rutewi.top^$all
@@ -22162,6 +22258,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||service.grahamfamilymedicine.com^$all
 ||service.mrnimesh.eu.cc^$all
 ||services.web-stu.com^$all
+||servicesderbc.shop^$all
 ||serwer1869978.home.pl^$all
 ||serwer2571804.home.pl^$all
 ||serwer2572324.home.pl^$all
@@ -22183,7 +22280,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||sevenundom.store^$all
 ||sevizatter.store^$all
 ||sexuaolfan.store^$all
-||sfamacompr.store^$all
 ||sfarbitrevo-solution.com^$all
 ||sfera-ia.click^$all
 ||sferzspett.casa^$all
@@ -22290,6 +22386,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||siliodkaztarelki.shop^$all
 ||silkroadt.shop^$all
 ||sillagevalesonde.com^$all
+||silnainvestmin.digital^$all
 ||silny-fondex.online^$all
 ||silverbrook.cyou^$all
 ||silvercoinix.space^$all
@@ -22400,6 +22497,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||slideapp.digital^$all
 ||slideimovax200.digital^$all
 ||slight-action-858332.framer.app^$all
+||slimhandelsplatform.pro^$all
 ||sling-muse.shop^$all
 ||sliolchous.xyz^$all
 ||sliplammos.store^$all
@@ -22491,7 +22589,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||smyk.nocibe-frshopp.sbs^$all
 ||smyk.salepl.com^$all
 ||smyk.vegisro.com^$all
-||snalincre.store^$all
 ||snap300atarax.cfd^$all
 ||snapaloxi600.pro^$all
 ||snapembolexxr.shop^$all
@@ -22540,8 +22637,10 @@ sklep-agrohurt.eu##^responseheader(location)
 ||soleilkapitange.digital^$all
 ||soleinvestivoai.com^$all
 ||solerendecto.store^$all
+||solevefundex.shop^$all
 ||solfondivo.store^$all
 ||solidaavalumbre.com^$all
+||solidactivencia.shop^$all
 ||solidariteit-welvaart.top^$all
 ||solidariteitwelvaart-za.com^$all
 ||solidcraft.rest^$all
@@ -22573,6 +22672,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||solvaneequitaux.shop^$all
 ||solvanihome.com^$all
 ||solvanix.net^$all
+||solvavermburg.shop^$all
 ||solvavermburgplateforme.shop^$all
 ||solvaxartionway.com^$all
 ||solverstore.shop^$all
@@ -22683,11 +22783,13 @@ sklep-agrohurt.eu##^responseheader(location)
 ||speedytut.digital^$all
 ||spelamenas.store^$all
 ||spendwrendaily.com^$all
+||spenndisvi.casa^$all
 ||speratrilo.casa^$all
 ||spiegreleg.casa^$all
 ||spiemipoca.store^$all
 ||spike-daypro2u.com^$all
 ||spikecormaxpro-ai.com^$all
+||spikekionex-300.digital^$all
 ||spikeproapp.net^$all
 ||spiklins.space^$all
 ||spiluwaveg.store^$all
@@ -22782,6 +22884,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||stakelispro300-click.pages.dev^$all
 ||stakelotemax-engine.com^$all
 ||stakelysecurities.cyou^$all
+||stakemanerix06.live^$all
 ||stakemanerix6.pro^$all
 ||stakemonry-uk.pro^$all
 ||stakemonry.com^$all
@@ -22813,6 +22916,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||starkreifbuchanz.com^$all
 ||starkvardeborg.pro^$all
 ||starkzahlentum.com^$all
+||starling-aegistra.live^$all
 ||staronfield.com^$all
 ||staronswave.com^$all
 ||staronwave.com^$all
@@ -23057,6 +23161,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||swaledalebeacon.top^$all
 ||swalsas.top^$all
 ||swampanthr.store^$all
+||swap-adipex-ai-spain.top^$all
 ||swap-avoirance.shop^$all
 ||swap-avoirane.shop^$all
 ||swap-lotemax-tech.com^$all
@@ -23072,6 +23177,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||swaptairend.com^$all
 ||swaptairis-fr.com^$all
 ||swaptairis-fr.info^$all
+||swaptairis-ia.live^$all
 ||swaptairis.com^$all
 ||swaptairisfrance.net^$all
 ||swaptairode.com^$all
@@ -23120,6 +23226,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||sylvanonex.store^$all
 ||sympatepid.store^$all
 ||sympathetic-harlequin-vakttgsh.edgeone.dev^$all
+||synaisor-ai.online^$all
 ||syncroomwithgustly.com^$all
 ||synergiequantique.shop^$all
 ||synspark.pics^$all
@@ -23180,6 +23287,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||t-systems.top^$all
 ||ta7uq8.craybze.pl^$all
 ||ta9gne.casa^$all
+||tablazosarinda.pro^$all
 ||taburnolanterna.top^$all
 ||tabzkcao24.one^$all
 ||tacogeg.space^$all
@@ -23276,6 +23384,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||tegypqt.click^$all
 ||teilhabenz.com^$all
 ||tekette.com^$all
+||teknoloji-haberleri.cfd^$all
 ||teknoloji-haberleri.sbs^$all
 ||teleantage.click^$all
 ||teleasdzxc.shop^$all
@@ -23647,6 +23756,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||tokenuit-fr.org^$all
 ||tokenxgptappv6.com^$all
 ||tokex.shop^$all
+||tokexvelemenyek.digital^$all
 ||tokkapitra.com^$all
 ||tokumitoushikamu-click.pages.dev^$all
 ||tolfex-official.net^$all
@@ -23849,6 +23959,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||trigocapitorio.space^$all
 ||trilhar-finvia.pro^$all
 ||trilhocaudalio.store^$all
+||trilhotrocamenca.site^$all
 ||trillrimun.store^$all
 ||trimoncezaw.info^$all
 ||trinovalorio.store^$all
@@ -23888,6 +23999,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||truantetra.store^$all
 ||truckimphu.store^$all
 ||tructanloc.store^$all
+||true-accrumance.cfd^$all
+||trueactivityapp.digital^$all
 ||trueendowmandship.com^$all
 ||trueequitonage.store^$all
 ||truegainery.com^$all
@@ -24253,7 +24366,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||truly6-voluptatem3.cfd^$all
 ||truly6-voluptatum97.cfd^$all
 ||truly7-alias18.cfd^$all
-||truly7-amet36.cfd^$all
 ||truly7-cum24.cfd^$all
 ||truly7-distinctio56.cfd^$all
 ||truly7-dolor44.cfd^$all
@@ -24296,7 +24408,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||truly7-sunt27.cfd^$all
 ||truly7-tempore14.cfd^$all
 ||truly7-tempore77.cfd^$all
-||truly7-totam81.cfd^$all
 ||truly7-ullam51.cfd^$all
 ||truly7-unde47.cfd^$all
 ||truly7-ut46.cfd^$all
@@ -24437,6 +24548,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||trwalydzialunek.com^$all
 ||trwetvxvg.com^$all
 ||trxmatrix-trxia.com^$all
+||tryggovgestheim.digital^$all
 ||tryggsparingai.digital^$all
 ||tryghedfinlore.digital^$all
 ||trzonrendownia-digital.pages.dev^$all
@@ -24742,6 +24854,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||valenzaalpha-aiv.org^$all
 ||valenzagpt.digital^$all
 ||valepatrimanca.store^$all
+||valerande-ai.net^$all
 ||valerande-fr.com^$all
 ||valerande-fr.net^$all
 ||valerande.live^$all
@@ -24896,7 +25009,9 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vasterendebrance.com^$all
 ||vasterendlieu-app.click^$all
 ||vasterendlieu.click^$all
+||vastfundria.shop^$all
 ||vastgroeivarentie.net^$all
+||vasto-preciamiento-spain.top^$all
 ||vastobonivanca.com^$all
 ||vastocambiante.click^$all
 ||vastocambiante.digital^$all
@@ -24952,6 +25067,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||velarendect.click^$all
 ||velario-it.online^$all
 ||velatrendy.com^$all
+||velavevodetto.shop^$all
 ||velerotokendesia.com^$all
 ||veletappas.store^$all
 ||velflow.xyz^$all
@@ -24973,6 +25089,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||velnoriaz.com^$all
 ||velnova.xyz^$all
 ||veloce-digitovia.net^$all
+||veloce-digitovia.org^$all
 ||velonex-arya.click^$all
 ||velorafonds.click^$all
 ||velorafundsaiv2-shop.pages.dev^$all
@@ -25058,6 +25175,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vermeil-inveroire.site^$all
 ||vermeilrandange.click^$all
 ||vermetage.com^$all
+||vermogvalbitai.click^$all
 ||vermogvent-ai.live^$all
 ||vermohandelrond.shop^$all
 ||vernata-celdorio.org^$all
@@ -25134,6 +25252,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vif-capitoire.net^$all
 ||vif-dexeris.shop^$all
 ||viferolekefo.info^$all
+||vigeurvaltrix.shop^$all
 ||vigiecapitelle.space^$all
 ||vigierendoire.store^$all
 ||vignemalemirador.pro^$all
@@ -25161,6 +25280,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vinsttornai.sbs^$all
 ||vinstvall-ai-sweden.sbs^$all
 ||vinstvera-se.net^$all
+||vinstvera.shop^$all
 ||vintagevesselhome.com^$all
 ||vintaroquorixhub.com^$all
 ||vinted-bestellung.de^$all
@@ -25698,7 +25818,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vinted.pi-ofera983459.lol^$all
 ||vinted.pi-ofera985466.shop^$all
 ||vinted.pi-oferta059301.top^$all
-||vinted.pi-oferta88421.lat^$all
 ||vinted.pi-oferta98456.lol^$all
 ||vinted.pi-oferta843543.shop^$all
 ||vinted.pi-oferta858151.lat^$all
@@ -26281,14 +26400,17 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vistula-ai.com^$all
 ||vitaragpt.org^$all
 ||viva-renda.net^$all
+||vivaceborsivon.shop^$all
 ||vivaceessorbance.com^$all
 ||vivaceportdex-engine.com^$all
 ||vivanellion.xyz^$all
+||vivedatavere.pro^$all
 ||vivequotivance.com^$all
 ||vividacuentavesa.org^$all
 ||vividaestimoranza.net^$all
 ||vividguide.rest^$all
 ||vividmeritavance.com^$all
+||vivido-cuotancia.org^$all
 ||vividocuotancia.com^$all
 ||vividoprovendanca.com^$all
 ||vividovalimenca.com^$all
@@ -26297,6 +26419,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vivofeliz.net^$all
 ||vixentrance.com^$all
 ||viziune-luxaris-solution.com^$all
+||vizyonerler.shop^$all
 ||vkaenk.amplk.pl^$all
 ||vkqw53.lat^$all
 ||vkupteraz.bond^$all
@@ -26322,6 +26445,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||voileavancoir.click^$all
 ||voilerendencia.space^$all
 ||voilerendino.space^$all
+||voittsalkkuin.digital^$all
 ||volarealto.click^$all
 ||volatitan-de.com^$all
 ||volatitan-tr.site^$all
@@ -26351,6 +26475,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||voxamixorepivaroka.online^$all
 ||vozakumelokovitizo.info^$all
 ||vp6a7o-x8ki-letl-twmt.n7.xano.io^$all
+||vraiactivenceai.shop^$all
 ||vrchol-finviora.shop^$all
 ||vrednostina.com^$all
 ||vrenkapstead-ai.com^$all
@@ -26410,6 +26535,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vxtrind-cndqmd.best^$all
 ||vy084y.computingx.pl^$all
 ||vycocio.info^$all
+||vydatnyusporisko-sk.net^$all
 ||vydikeu.com^$all
 ||vyrqolen-official.com^$all
 ||vyvopr.palandokenmedya.com^$all
@@ -26458,8 +26584,10 @@ sklep-agrohurt.eu##^responseheader(location)
 ||wasnj0vki.s3.eu-central-1.amazonaws.com^$all
 ||wasserfall-investtra.cfd^$all
 ||wasserfall-investtra.info^$all
+||wasserfall-investtra.org^$all
 ||wasserfallinvesttra-nl.com^$all
 ||wasserfallinvesttra.org^$all
+||wasserfallinvesttrade.online^$all
 ||wassim-dhouib.workers.dev^$all
 ||watawolith.lovable.app^$all
 ||watchet-curragh.shop^$all
@@ -26529,6 +26657,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||wermandrix.shop^$all
 ||wermoqalix.shop^$all
 ||wersawoliss.lovable.app^$all
+||wertheingpt.click^$all
 ||wertmehrkeit.com^$all
 ||wertmere.space^$all
 ||weryf-bankowa.icu^$all
@@ -26690,11 +26819,11 @@ sklep-agrohurt.eu##^responseheader(location)
 ||wovenandshore.com^$all
 ||wp20al.bastilleinfotech.com^$all
 ||wp-2pl.byethost24.com^$all
-||wp.harmoniously.vu^$all
 ||wpkonto-48f0a.wasmer.app^$all
 ||wpl-poczta.byethost5.com^$all
 ||wposahrseco.lovable.app^$all
 ||wqyrsaolisn.lovable.app^$all
+||wrenforda.org^$all
 ||wrenfordia.net^$all
 ||wrensinharbor.com^$all
 ||wrenstone.net^$all
@@ -27128,6 +27257,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||zeniteri.icu^$all
 ||zenitfondivo-italy.com^$all
 ||zenitfondo.store^$all
+||zenith-array.digital^$all
 ||zenithaccru.com^$all
 ||zenithai.digital^$all
 ||zenithinverix-pro.pages.dev^$all
@@ -27169,6 +27299,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||zerapalosentodavoravoluma.digital^$all
 ||zerbimissu.store^$all
 ||zero-24h.eu^$all
+||zervanero-bot.com^$all
 ||zervanero.info^$all
 ||zervaqonio.shop^$all
 ||zespolgoldentime.pl^$all
@@ -27276,6 +27407,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||zrelosiste.app^$all
 ||zrelosjaj.com^$all
 ||zrywfinoble.com^$all
+||zskal.live^$all
 ||zu4wlo.cfd^$all
 ||zuccaciyex.digital^$all
 ||zucchdisan.store^$all
@@ -27287,6 +27419,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||zunqavemiro.shop^$all
 ||zunqelvario.shop^$all
 ||zunqoraveli.shop^$all
+||zunveraldoat.com^$all
 ||zunvoratings.cyou^$all
 ||zuqvemrok.sbs^$all
 ||zurorenivavifexuvapa.life^$all
