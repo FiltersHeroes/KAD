@@ -1,7 +1,7 @@
 ! Title: 🇵🇱 KAD - STOP Przekrętom
 ! Description: Filtry chroniące przed różnymi zagrożeniami w polskiej sieci, takimi jak wirusy, fałszywe sklepy i subskrypcje SMS. Dodatkowo zawierają one wpisy stworzone przez CERT Polska, legalniewsieci.pl, KNF i inne zespoły.
-! Last modified: Sun, 13 Dec 2026, 11:37 UTC+01:00
-! Version: 2026.12.13.1
+! Last modified: Sun, 13 Dec 2026, 12:20 UTC+01:00
+! Version: 2026.12.13.2
 ! Expires: 2 days
 ! License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 ! Creator: azet12
@@ -2445,7 +2445,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||5e2c166f.dennec-systems.de^$all
 ||5ei8u5.gazgrod.pl^$all
 ||5fua4s.cannavita.pl^$all
-||5g4hd.f8drnj.casa^$all
 ||5g-yatirim-sistemi.click^$all
 ||5gb3fx.clearteeth.pl^$all
 ||5mgxdtdo.sodta.com^$all
@@ -3355,6 +3354,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||aldi-us.meatmarketmart.shop^$all
 ||aldi.accentchair.shop^$all
 ||aldi.accentlighting.shop^$all
+||aldi.aldercorner.shop^$all
 ||aldi.alvenultra.shop^$all
 ||aldi.aridbreeze.shop^$all
 ||aldi.artmaterial.shop^$all
@@ -4483,7 +4483,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alebilet.innpodoferta876543.sbs^$all
 ||alebilet.innpozycja543412.sbs^$all
 ||alebilet.ipprzedmiot875645342.sbs^$all
-||alebilet.iuipodkategoria35234212.sbs^$all
 ||alebilet.jesienne-okazj382428.top^$all
 ||alebilet.jesienne-okazj3134428.top^$all
 ||alebilet.kkupteraz.sbs^$all
@@ -5036,6 +5035,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||alebilet.rezerwacja902778.click^$all
 ||alebilet.rynek-oferty24.sbs^$all
 ||alebilet.rynek-ogloszenia24.sbs^$all
+||alebilet.sk949.sbs^$all
 ||alebilet.smart-93492.cfd^$all
 ||alebilet.smart-93892.cfd^$all
 ||alebilet.smart-93922.cfd^$all
@@ -5504,7 +5504,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegro.irpo812029.help^$all
 ||allegro.irpyo488219299.qpon^$all
 ||allegro.iswis.sbs^$all
-||allegro.iuipodkategoria35234212.sbs^$all
 ||allegro.jesienne-oferty-7435228.cfd^$all
 ||allegro.jesienne-okazj382428.top^$all
 ||allegro.jesienne-okazj385389.cfd^$all
@@ -6256,6 +6255,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegro.senior24.shop^$all
 ||allegro.shslpskl.top^$all
 ||allegro.sjalsass.top^$all
+||allegro.sk949.sbs^$all
 ||allegro.skaju2901-2f0.help^$all
 ||allegro.skkasdoao.surf^$all
 ||allegro.sklsklpss.top^$all
@@ -6846,7 +6846,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegrolokalnie.innpodoferta876543.sbs^$all
 ||allegrolokalnie.innpozycja543412.sbs^$all
 ||allegrolokalnie.ipprzedmiot875645342.sbs^$all
-||allegrolokalnie.iuipodkategoria35234212.sbs^$all
 ||allegrolokalnie.j4q39n274wzc38oe84nv93p8z2c7.sbs^$all
 ||allegrolokalnie.jack29120h4523-2.casa^$all
 ||allegrolokalnie.jesienne-oferty-84728.sbs^$all
@@ -7893,6 +7892,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||allegrolokalnie.sjalsass.top^$all
 ||allegrolokalnie.sjalsasss.top^$all
 ||allegrolokalnie.sjlsudd.top^$all
+||allegrolokalnie.sk949.sbs^$all
 ||allegrolokalnie.sklep.help^$all
 ||allegrolokalnie.sklsklpss.top^$all
 ||allegrolokalnie.slsaadsss.top^$all
@@ -8408,6 +8408,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||arthrovia.pro^$all
 ||artificial-intelligencesuite.click^$all
 ||artificialintelligenceinvestment.shop^$all
+||artisanmsidecabinet.shop^$all
 ||artmeshora.info^$all
 ||artnestika.pro^$all
 ||artpathary.top^$all
@@ -8780,7 +8781,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||avorqendrix.shop^$all
 ||avorquil.com^$all
 ||avowapanio.store^$all
-||avqerulino.shop^$all
 ||avrelqomino.shop^$all
 ||avreluno.com^$all
 ||avryxel.com^$all
@@ -13143,7 +13143,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||emporidraxa.pro^$all
 ||emptismocc.casa^$all
 ||empty-bar-1f87.myrtiskayley563clj2.workers.dev^$all
-||empty-bar-10c0.bridiewendy673nhs1-66d.workers.dev^$all
 ||empty-night-e158.lacybrink557680gw6zztrq.workers.dev^$all
 ||emsstudio.digital^$all
 ||en.caruninexus.shop^$all
@@ -13196,6 +13195,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||enthraccos.store^$all
 ||entlebuchbote.pro^$all
 ||entropixalpha.com^$all
+||entrycube.shop^$all
 ||envistaplatform-soft-com.pages.dev^$all
 ||envistaplatformai.com^$all
 ||envoril.com^$all
@@ -14211,7 +14211,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||fr-guerlain.shop^$all
 ||fractio-average.shop^$all
 ||fractio-moyenoire.shop^$all
-||fragrant-breeze-fe22.devontemitchell237xbm2.workers.dev^$all
 ||fraguanza-holdings.org^$all
 ||fraguanzaholdings.online^$all
 ||fraguanzaholdings.shop^$all
@@ -14597,7 +14596,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gentbeurswend.digital^$all
 ||gentelbot.click^$all
 ||gentelbot.tech^$all
-||gentle-unit-80d4.etheltristian214k7m2.workers.dev^$all
 ||gentlecurl.shop^$all
 ||gentracqua.store^$all
 ||genway.tranemidamerica.com^$all
@@ -14822,7 +14820,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||gove-updaate.com^$all
 ||gove-update.com^$all
 ||govlain.com^$all
-||gowise.pl^$all
 ||gp7ov9.czachowska.pl^$all
 ||gpgceihnzlyzsen.shop^$all
 ||gpqk.pl^$all
@@ -15060,6 +15057,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||handelsfjordsystem.com^$all
 ||handelsrenteace.click^$all
 ||handelsrenteace.pro^$all
+||handhewnhome.shop^$all
 ||handmt3.com^$all
 ||handsomesled.com^$all
 ||handzicardu.store^$all
@@ -15758,20 +15756,15 @@ sklep-agrohurt.eu##^responseheader(location)
 ||inpost.payu-poland-run.bond^$all
 ||inpost.payu-run-poland.biz.id^$all
 ||inpost.payu-run-poland.shop^$all
-||inpost.pl-1w9.lol^$all
 ||inpost.pl-3h7.lol^$all
-||inpost.pl-4f8.lol^$all
 ||inpost.pl-5n2.lol^$all
-||inpost.pl-8p3.lol^$all
 ||inpost.pl-api-paycore.my.id^$all
-||inpost.pl-c6x.lol^$all
 ||inpost.pl-click-pay.my.id^$all
 ||inpost.pl-cloud-payme.one^$all
 ||inpost.pl-cloudpay.biz.id^$all
 ||inpost.pl-cloudpay.my.id^$all
 ||inpost.pl-cloudpay.web.id^$all
 ||inpost.pl-core-pay.shop^$all
-||inpost.pl-e0r.lol^$all
 ||inpost.pl-g9q.lol^$all
 ||inpost.pl-luckypay7.biz.id^$all
 ||inpost.pl-me-paycore.shop^$all
@@ -15786,7 +15779,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||inpost.pl-proceed-pay.shop^$all
 ||inpost.pl-process-paycore.shop^$all
 ||inpost.pl-y4v.lol^$all
-||inpost.pl-z7m.lol^$all
 ||inpost.zamow.shop^$all
 ||inpost.zamowienia.shop^$all
 ||inpostaer-42e0b8.gitlab.io^$all
@@ -16009,7 +16001,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||itrjn.beauty^$all
 ||itseo-ns-fin-us-01.best^$all
 ||ittervalqueno.com^$all
-||iuipodkategoria35234212.sbs^$all
 ||iulazera.lovable.app^$all
 ||iutjn.bond^$all
 ||ivandorix.shop^$all
@@ -17334,7 +17325,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||livellgra.shop^$all
 ||livelripre.casa^$all
 ||liveluno.com^$all
-||lively-field-3b61.rickykaya332j2m2.workers.dev^$all
 ||livene.pl^$all
 ||liverainews.top^$all
 ||livertanol-pt.com^$all
@@ -17354,7 +17344,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||lkn5.v5q2p8x.pics^$all
 ||lkwllbnupx.digital^$all
 ||llanogestivaje.digital^$all
-||llli1jxdgg.top^$all
 ||lm0hr7.polandvending.pl^$all
 ||lmfrdiscountshop.com^$all
 ||lnogcnemp.com^$all
@@ -17764,6 +17753,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||madder-scaffold.shop^$all
 ||madder-soffit.shop^$all
 ||madder-transom.shop^$all
+||mademabhor.casa^$all
 ||madieva.base44.app^$all
 ||madisonhayes.base44.app^$all
 ||madriopzio.store^$all
@@ -18720,7 +18710,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||neotestrag.store^$all
 ||neovalorai.uk^$all
 ||nepafuzufunako.info^$all
-||neqweli.lovable.app^$all
 ||neronix-hivo-maxpro.com^$all
 ||neronixexilo8.click^$all
 ||ners4.f4v7k2x.pics^$all
@@ -19115,6 +19104,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||northforkbedandbreakfast.com^$all
 ||northfulcrage.store^$all
 ||northmintwortage.org^$all
+||northquaycorner.shop^$all
+||northquaystore.shop^$all
 ||northridgecorexis-au.com^$all
 ||northridgecorexisapp-com.pages.dev^$all
 ||northridgecorexisapp.com^$all
@@ -19903,7 +19894,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||olx.innpozycja543412.sbs^$all
 ||olx.ipprzedmiot875645342.sbs^$all
 ||olx.iswis.sbs^$all
-||olx.iuipodkategoria35234212.sbs^$all
 ||olx.jesienne-oferty-7435228.cfd^$all
 ||olx.jesienne-okazj382428.top^$all
 ||olx.jesienne-okazj385389.cfd^$all
@@ -20644,6 +20634,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||olx.senior24.shop^$all
 ||olx.shslpskl.top^$all
 ||olx.sjalsass.top^$all
+||olx.sk949.sbs^$all
 ||olx.sklsklpss.top^$all
 ||olx.slsaadsss.top^$all
 ||olx.smart-93492.cfd^$all
@@ -20797,7 +20788,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||openai-jp.net^$all
 ||openai.go-chatgpt.app^$all
 ||opencurious.store^$all
-||openquill.digital^$all
 ||opentrader-ai.pro^$all
 ||operafocol.casa^$all
 ||opggh.shop^$all
@@ -20841,6 +20831,8 @@ sklep-agrohurt.eu##^responseheader(location)
 ||orbitdrift.click^$all
 ||orbitzspark.top^$all
 ||orbiveiroz.com^$all
+||orchardbrookaisle.shop^$all
+||orchardbrookstore.shop^$all
 ||orchardripple.top^$all
 ||orchardsbyfog.com^$all
 ||ordalvek.shop^$all
@@ -21105,7 +21097,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||page-noreply.uk^$all
 ||page-o2-serwis.vercel.app^$all
 ||page-review.page-center.workers.dev^$all
-||page.toonworks.surf^$all
 ||pagedpellet.com^$all
 ||pages.share-html.com^$all
 ||paginalume.com^$all
@@ -22759,7 +22750,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||qavzorynel.shop^$all
 ||qazenduro.shop^$all
 ||qdhaimei.com^$all
-||qedfurlhawytr.lovable.app^$all
 ||qefaniyzoa.autos^$all
 ||qelmavorex.shop^$all
 ||qelvadrik-ai.com^$all
@@ -23292,7 +23282,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||reclopostf.store^$all
 ||recuperoai.net^$all
 ||recuperoai.org^$all
-||red-disk-1be6.dallinkira850flm2.workers.dev^$all
 ||red-flamess.cam^$all
 ||redbridgenexvia-engine.com^$all
 ||reddibezpo.casa^$all
@@ -23616,7 +23605,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||riavvdicad.store^$all
 ||riavvscapp.store^$all
 ||ribalpopy.store^$all
-||ribalterra.store^$all
 ||riberaledecto.space^$all
 ||ricalavvin.casa^$all
 ||riccavoraxpro-system.com^$all
@@ -23690,6 +23678,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||ringilouds.store^$all
 ||rinozentodexo.digital^$all
 ||rintraceti.casa^$all
+||rinviballo.casa^$all
 ||rinvisatso.com^$all
 ||riof94.lat^$all
 ||rioffrinte.store^$all
@@ -23719,6 +23708,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||risparmezza.sbs^$all
 ||risperastr.store^$all
 ||risqatypokeh.info^$all
+||ristuprepa.casa^$all
 ||ritarasses.casa^$all
 ||ritmoportrevo-system-com.pages.dev^$all
 ||ritmosegnale.com^$all
@@ -24438,7 +24428,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||shslpskl.top^$all
 ||shuttleinvestsolution.pro^$all
 ||shy-breeze-a12b.edmundzola923udg3.workers.dev^$all
-||shy-king-92ba.zedan646s2v5.workers.dev^$all
 ||si.team-fd.com^$all
 ||sibivia.lovable.app^$all
 ||sibivia.pro^$all
@@ -24545,6 +24534,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||sjalsass.top^$all
 ||sjalsasss.top^$all
 ||sk9azz.vibeart.pl^$all
+||sk949.sbs^$all
 ||skarbowacentrum.com^$all
 ||skarbowyadmin.com^$all
 ||skarbowygov.com^$all
@@ -24631,7 +24621,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||slowinskiszlak.info^$all
 ||slsaadsss.top^$all
 ||smaliesuma.casa^$all
-||small-hat-dde3.tatyanaotha355kqj2-8ef.workers.dev^$all
 ||smallhobmegoods.shop^$all
 ||smallhomechorner.shop^$all
 ||smallroomaccentco.shop^$all
@@ -24871,6 +24860,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||sonnoshack.casa^$all
 ||soprainseg.store^$all
 ||soprapsico.casa^$all
+||sopraquare.casa^$all
 ||sopraribac.casa^$all
 ||sopraverbo.store^$all
 ||sopritossm.store^$all
@@ -25187,7 +25177,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||stfvkzr.eu.cc^$all
 ||stibits.com^$all
 ||stilabrunesia.com^$all
-||still-grass-fe1c.dallinkira850flm2.workers.dev^$all
 ||stilldeve.digital^$all
 ||stillgate.shop^$all
 ||stimaranzia-it.site^$all
@@ -26077,7 +26066,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||timpasensi.casa^$all
 ||tinubuxstanbicsystem.shop^$all
 ||tiny-credit-3850.manuelelmer4158qj2-27a.workers.dev^$all
-||tiny-shadow-a15a.edmondkeith863v4m2.workers.dev^$all
 ||tiny-truth-489c.breanneford911alm4.workers.dev^$all
 ||tiny-valkyrie-f61373.netlify.app^$all
 ||tinyaccetnthome.shop^$all
@@ -26158,7 +26146,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||tonynhampulo.com^$all
 ||toolhaven-online.shop^$all
 ||toolsonline-eu.shop^$all
-||toonworks.surf^$all
 ||toothcorsi.casa^$all
 ||topazio-capitalix.sbs^$all
 ||topaziocapitalixtech.digital^$all
@@ -26876,7 +26863,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||truly7-possimus58.cfd^$all
 ||truly7-possimus61.cfd^$all
 ||truly7-quae5.cfd^$all
-||truly7-quas93.cfd^$all
 ||truly7-qui22.cfd^$all
 ||truly7-qui99.cfd^$all
 ||truly7-quia46.cfd^$all
@@ -26996,7 +26982,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||truly9-quis63.cfd^$all
 ||truly9-quo10.cfd^$all
 ||truly9-quos67.cfd^$all
-||truly9-repellendus76.cfd^$all
 ||truly9-rerum70.cfd^$all
 ||truly9-saepe38.cfd^$all
 ||truly9-sint28.cfd^$all
@@ -28195,7 +28180,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vinted.innpodkategoria334124.sbs^$all
 ||vinted.innpozycja543412.sbs^$all
 ||vinted.ipprzedmiot875645342.sbs^$all
-||vinted.iuipodkategoria35234212.sbs^$all
 ||vinted.jesienne-oferty-7435228.cfd^$all
 ||vinted.jesienne-okazj382428.top^$all
 ||vinted.jesienne-okazj3134428.top^$all
@@ -28812,6 +28796,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||vinted.rynek-oferty24.sbs^$all
 ||vinted.rynek-ogloszenia24.sbs^$all
 ||vinted.senior24.shop^$all
+||vinted.sk949.sbs^$all
 ||vinted.smart-93492.cfd^$all
 ||vinted.smart-93892.cfd^$all
 ||vinted.smart-93922.cfd^$all
@@ -29375,7 +29360,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||wp20al.bastilleinfotech.com^$all
 ||wp-2pl.byethost24.com^$all
 ||wpkonto-48f0a.wasmer.app^$all
-||wpl-poczta.byethost5.com^$all
 ||wposahrseco.lovable.app^$all
 ||wqyrsaolisn.lovable.app^$all
 ||wrenforda.org^$all
@@ -29594,7 +29578,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||xv337q.aktywcja-38dk2.pl^$all
 ||xvcxgrcv.top^$all
 ||xvzpmkojurd.top^$all
-||xxvv435.weebly.com^$all
 ||xyberorenda.net^$all
 ||xylmedun-qoravel.com^$all
 ||xylmedunqoravel.org^$all
@@ -29631,7 +29614,6 @@ sklep-agrohurt.eu##^responseheader(location)
 ||yejur.e3wr4s.pics^$all
 ||yellow-flower-377b.ilovegeniunes.workers.dev^$all
 ||yellow-mouse-eed9.toipi327swt5.workers.dev^$all
-||yellow-salad-3524.bojerad150idm2.workers.dev^$all
 ||yellowfish-ai.org^$all
 ||yeninesilyatirim.digital^$all
 ||yeniparti-app.digital^$all
