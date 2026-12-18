@@ -1,7 +1,7 @@
 ! Title: 🇵🇱 KAD - STOP Przekrętom
 ! Description: Filtry chroniące przed różnymi zagrożeniami w polskiej sieci, takimi jak wirusy, fałszywe sklepy i subskrypcje SMS. Dodatkowo zawierają one wpisy stworzone przez CERT Polska, legalniewsieci.pl, KNF i inne zespoły.
-! Last modified: Fri, 18 Dec 2026, 20:12 UTC+01:00
-! Version: 2026.12.18.1
+! Last modified: Fri, 18 Dec 2026, 20:22 UTC+01:00
+! Version: 2026.12.18.2
 ! Expires: 2 days
 ! License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 ! Creator: azet12
@@ -20693,6 +20693,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||pheira-voltreksc.pro^$all
 ||pheira-voltreksc.top^$all
 ||pheiravoltreksc.site^$all
+||phenextrading-digital.pages.dev^$all
 ||phenextrading.digital^$all
 ||philosophicalatheism.com^$all
 ||phlebrelat.casa^$all
@@ -23015,6 +23016,7 @@ sklep-agrohurt.eu##^responseheader(location)
 ||rivolizia.com^$all
 ||rivolizio.com^$all
 ||rivolstrap.store^$all
+||rivona-valsartan.com^$all
 ||rivoncalessov.net^$all
 ||rivoncalessovsoftware.shop^$all
 ||rivonlex.shop^$all
