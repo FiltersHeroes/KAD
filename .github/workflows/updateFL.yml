@@ -3,7 +3,7 @@ name: Aktualizacja listy
 on:
   workflow_dispatch: null
   schedule:
-      - cron: "57 7,11,15,19 * * *"
+      - cron: "17 7,11,15,19 * * *"
         timezone: 'Europe/Warsaw'
       - cron: "15 0 * * 0"
         timezone: 'Europe/Warsaw'
